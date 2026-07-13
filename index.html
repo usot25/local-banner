@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test- Download to Local</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --maroon: #7a0019;
+            --background: #f5f5f5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Righteous", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-weight: 400;
+            font-style: normal;
+            background: var(--background);
+            color: var(--maroon);
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            margin-bottom: 48px;
+            opacity: 0.9;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(122, 0, 25, 0.15);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width:768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.15rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Local Hosting</h2>
+        <p>
+            <a href="https://my.onetrust.com/s/article/UUID-3e2923d6-8364-c2fa-0625-7897395f4cd2" target="_blank"
+                rel="noopener noreferrer">
+                View Documentation
+            </a>
+        </p>
+        <p class="subtitle"> Learn about deploying and managing OneTrust Cookie Consent scripts using locally hosted
+            assets while maintaining a consistent consent experience across digital properties. </p>
+        <section>
+            <h2>Introduction</h2>
+            <p> Organisations implementing consent management solutions often evaluate different hosting approaches to
+                align with technical requirements, governance standards, and regional infrastructure considerations.
+            </p>
+            <p> Local script hosting provides additional control over deployment environments and allows consent assets
+                to be served directly from the organisation's infrastructure. </p>
+
+            <div class="media-box">
+                <h2>testing - embedded page</h2>
+                <iframe src="https://usot25.github.io/pages/page2.html"
+                    title="Embedded Site Testing without wrapper changes">
+                </iframe>
+            </div>
+            <div class="media-box">
+                <h2>testing - no cookie yt video</h2>
+                <iframe class="youtube-frame"
+                    src="https://www.youtube-nocookie.com/embed/aaExiKsvt9A?si=qm5sF9BmoxrjO_Pt"
+                    title="YouTube video player" frameborder="2" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>Why Consider Local Hosting?</h2>
+            <ul>
+                <li>Greater control over deployment infrastructure and hosting environments.</li>
+                <li>Support for regions where external CDN connectivity may be limited.</li>
+                <li>Alignment with internal security and governance requirements.</li>
+                <li>Ability to manage consent assets alongside existing website resources.</li>
+                <li>Flexibility in deployment and release management processes.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>How Local Hosting Works</h2>
+            <p> A local deployment model typically involves downloading the required Cookie Consent assets and hosting
+                them on an organisation's own servers. </p>
+            <p> Website visitors continue to receive the same consent experience while the supporting scripts are
+                delivered from the organisation's chosen infrastructure rather than directly from a hosted CDN. </p>
+        </section>
+        <section>
+            <h2>Deployment Considerations</h2>
+            <ul>
+                <li>Keep published consent configurations up-to-date.</li>
+                <li>Republish and redeploy scripts whenever significant changes are made.</li>
+                <li>Validate implementations in testing and production environments.</li>
+                <li>Maintain appropriate version control procedures.</li>
+                <li>Monitor website performance after deployment.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Regional and Network Considerations</h2>
+            <p> Some organisations operate websites in locations where access to external content delivery networks may
+                be challenging or subject to performance constraints. </p>
+            <p> In these cases, hosting consent assets locally may help improve reliability and provide greater control
+                over how consent experiences are delivered to end users. </p>
+        </section>
+        <section>
+            <h2>Benefits of Effective Consent Management</h2>
+            <p> Strong consent management practices help organisations improve transparency, enhance customer trust, and
+                support broader privacy and compliance initiatives. </p>
+            <p> Providing clear notice and choice experiences can contribute to more informed user decisions and a
+                better overall digital experience. </p>
+        </section>
+        <section>
+            <h2>Best Practices</h2>
+            <ul>
+                <li>Review consent configurations before publishing updates.</li>
+                <li>Maintain documentation of deployment procedures.</li>
+                <li>Perform periodic testing of banners and preference centres.</li>
+                <li>Establish rollback procedures for production deployments.</li>
+                <li>Verify that all consent-related functionality behaves as expected following updates.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            <p><strong>Can locally hosted scripts still provide the same consent experience?</strong></p>
+            <p> Yes. The hosting location changes, while the consent experience delivered to visitors remains consistent
+                when deployed correctly. </p>
+            <p><strong>Should organisations update locally hosted files regularly?</strong></p>
+            <p> Yes. Changes to consent configurations should be incorporated into the deployed assets to ensure
+                visitors receive the latest experience. </p>
+            <p><strong>When might local hosting be useful?</strong></p>
+            <p> Organisations may consider local hosting when they require greater deployment control, specific regional
+                hosting considerations, or alignment with internal infrastructure standards. </p>
+        </section>
+        <section>
+            <h2>Conclusion</h2>
+            <p> Whether deploying through a CDN or local infrastructure, maintaining an effective consent management
+                strategy is key to delivering transparent, trustworthy digital experiences. </p>
+            <p> By following sound deployment and governance practices, organisations can support both privacy
+                objectives and operational requirements while providing a consistent experience to their website
+                visitors. </p>
+        </section>
+        <footer> Local Hosting Test Page </footer>
+    </div>
+</body>
+
+</html>
